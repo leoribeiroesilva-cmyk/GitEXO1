@@ -1,5 +1,5 @@
-
 <?php
-$prenom =$_POST['Prenom'];
-$nom =$_POST['Nom'];
-echo "bonjour $prenom $nom !";
+$host = $_SERVER['HTTP_HOST'];
+$uri = rtrim(dirname($_SERVER['PHP_SELF']), '/\\');
+header("Location: http://$host$uri/$uri...");
+?>
